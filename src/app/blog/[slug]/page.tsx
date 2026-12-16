@@ -3,11 +3,12 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
-import { getAllPosts, getPostBySlug, getPostHtml, getRelatedPosts } from '@/utils/posts';
+import { getAllPosts, getPostBySlug, getPostHtml } from '@/utils/posts';
 import { getAuthorBySlug } from '@/data/authors';
 import { siteDetails } from '@/data/siteDetails';
 import Container from '@/components/Container';
 import BlogContent from '@/components/BlogContent';
+import ArticleRelated, { prepareArticleEnding } from '@/components/ArticleRelated';
 import { scrollableWide } from '@/utils/articleHtml';
 import { postLastmod } from '@/utils/lastmod';
 import { FiArrowLeft, FiClock } from 'react-icons/fi';
@@ -57,9 +58,10 @@ const BlogPostPage = async ({ params }: { params: Promise<{ slug: string }> }) =
         notFound();
     }
 
-    const contentHtml = scrollableWide(await getPostHtml(slug));
+    const articleHtml = scrollableWide(await getPostHtml(slug));
+    const allPosts = getAllPosts();
+    const { contentHtml, recommendation } = prepareArticleEnding(post, allPosts, articleHtml, SITE_URL);
     const author = getAuthorBySlug(post.authorSlug);
-    const related = getRelatedPosts(slug);
 
 
     const postUrl = `${SITE_URL}/blog/${slug}`;
@@ -161,20 +163,7 @@ const BlogPostPage = async ({ params }: { params: Promise<{ slug: string }> }) =
                         </Link>
                     </aside>
 
-                    {related.length > 0 && (
-                        <section data-related-articles aria-labelledby="verder-lezen" className="mt-12 pt-8 border-t border-[var(--card-border)]">
-                            <h2 id="verder-lezen" className="text-2xl font-bold mb-6 text-[var(--foreground)]">Verder lezen</h2>
-                            <ul className="grid gap-4 md:grid-cols-2">
-                                {related.map((item) => (
-                                    <li key={item.slug}>
-                                        <Link href={`/blog/${item.slug}`} className="block h-full p-5 bg-[var(--card-background)] rounded-2xl border border-[var(--card-border)] hover:border-[var(--secondary)] transition-colors">
-                                            <span className="block font-semibold text-[var(--foreground)]">{item.title}</span>
-                                        </Link>
-                                    </li>
-                                ))}
-                            </ul>
-                        </section>
-                    )}
+                    <ArticleRelated current={post} posts={allPosts} recommendation={recommendation} />
 
                     {author && (
                         <div className="mt-12 p-6 bg-[var(--card-background)] rounded-2xl border border-[var(--card-border)]">

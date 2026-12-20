@@ -99,7 +99,7 @@ const BlogPostPage = async ({ params }: { params: Promise<{ slug: string }> }) =
     };
 
     return (
-        <div className="py-24 bg-[var(--background)]">
+        <div className="py-24 md:pt-52 bg-[var(--background)]">
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
             <Container className="max-w-4xl">
@@ -113,13 +113,11 @@ const BlogPostPage = async ({ params }: { params: Promise<{ slug: string }> }) =
                 <div className="relative h-[200px] md:h-[400px] w-full rounded-2xl overflow-hidden mb-8 shadow-sm">
                     <Image
                         src={post.image}
-                        alt={post.title}
+                        alt={`${post.title} (AI-beeld)`}
                         fill
-                        className="object-cover"
+                        className="object-cover object-left-bottom"
                         priority
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-6 md:p-10">
-                    </div>
                 </div>
 
                 <div data-article-body className="max-w-3xl mx-auto" style={{ overflowWrap: 'break-word', hyphens: 'auto' }}>

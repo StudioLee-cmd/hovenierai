@@ -1,398 +1,458 @@
 {
  "3d-tuinontwerp-sketchup-vectorworks-als-verkooptool": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "f288975e8ba9e4fa7d69fc8fb45813c7f1acf48bec699cfd2f9fff2abe0b8365"
+  "lastmod": "2026-11-15T16:15:18+01:00",
+  "sha256": "ba9f2412f3e8400dc82ab2bb79c00844b6a4c19ec1458d2c46fe83a82c2c9d64"
  },
  "administratie-hovenier-boekhouding-facturatie": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "c27ca69aaebfb12da37b9c89a02bf23f8e5e02cb713d5fc858919c80c9241e9e"
+  "lastmod": "2026-11-20T15:57:25+01:00",
+  "sha256": "90de392e4d2c5c335a05b2de6bd7b220a6ff3324234880b1efd96efe2f31c299"
  },
  "afspraak-herinneringen-hovenier": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "6625ab27e7696db6080ed62b40dd4a16072b10df41aab60a0f926dcfe3b70557"
+  "lastmod": "2026-11-20T15:57:25+01:00",
+  "sha256": "ed1db7cbd642626fdd6384a9702cf88f57e5a45ec33f96fa51c1b2a6ef0789a6"
  },
  "ai-chatbot-trainen-hoveniers-data-4-manieren": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "474e80d0ff7373405a02b5dbf4de3f2e004377182527e64b902a9ce445fdb240"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "ab25a1f51bef5c4ff372367cdfdb256555ea697aa1ec989422b57c4e3b71e849"
  },
  "ai-search-audit-hoveniers-chatgpt-meting": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "d34f4580ae396a46b9923b620ab32640ab92547a51cf1fdfdbc0a61cb443359a"
+  "lastmod": "2026-11-15T16:15:18+01:00",
+  "sha256": "320f8a8cf4166a5b980693034932f251756c41c8182266ac444e38b5a61c4971"
  },
  "ai-telefonist-trainen-hovenier-plantnamen": {
-  "lastmod": "2026-11-12T19:03:04+01:00",
-  "sha256": "3f4a22cd9cf85bbdc1148dba7aad8cd63f37db89b441e564be147f79ff88f48b"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "ac40d1270cceafa60e7257889cd2433019e2a82f0da02aa3232643b64d428a83"
  },
  "ai-telefoniste-voor-hoveniers": {
   "lastmod": "2026-11-12T19:31:13+01:00",
   "sha256": "1d77827f2b38fd07f5553c75e4fc713bc925619470ebe570c3df1fe8696d60c2"
  },
  "ai-voor-hoveniers-slimmer-offreren-meer-klanten": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "2e9c2770ff49472b263018399c4e67b41e8dd10dec7366f047c389e4b55cf379"
+  "lastmod": "2026-11-20T15:57:25+01:00",
+  "sha256": "c4e9f85c156aab3f7a9cf65a265622044dd3d180543f2477c996a4e85f89b7f3"
  },
  "beste-software-voor-hoveniers-2026": {
-  "lastmod": "2026-11-12T19:03:04+01:00",
-  "sha256": "88b73bda8674e51ac405587fa3edbf7eddc04145c522188eca43503ee7de097e"
+  "lastmod": "2026-11-20T15:57:25+01:00",
+  "sha256": "bb7be929f29edb53308b1bb9cc01d5d23b6ce5756955c18cd4660dd04d998ec1"
  },
  "calculatieprogramma-hovenier-m2-naar-marge": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "f85aae24d284f19481f136fa5df8e22bc608200be3a2a975652d1a2e5ade8a64"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "1bfb15998eaeb4fc141de6b82fc25e26306be9092ad4bb70187049d4b9a67957"
  },
  "chatbot-of-faq-pagina-hovenier-welke-vraag-waar": {
-  "lastmod": "2026-11-12T19:03:04+01:00",
-  "sha256": "d0c8e4ac0deefa26ffd81a465cbef42173cb3aadb043cb20bcd197e1a027213f"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "82dd1409fafa89239ca47e094d12b28f9d8e21da57d654ef4ba9288214aff884"
+ },
+ "chatbot-prestaties-meten-hovenier": {
+  "lastmod": "2026-12-23T02:05:18+01:00",
+  "sha256": "de7c0472e90db02e32c8895afa9c3205397ecbd71c6c63906f1541167951e8b5"
+ },
+ "chatbot-tuinfoto-indicatie-hovenier": {
+  "lastmod": "2026-12-16T04:43:14+01:00",
+  "sha256": "cdc3f8655d929d442f3f0ef4ea78035e73487e43fe9376f3051c1b052b13b978"
  },
  "concurrentieanalyse-hoveniers-6-datapunten": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "f27981ac760622f5a0f165f1a45b515382e81838d1aa6534bc5f1a1aa5b875be"
+  "lastmod": "2026-11-20T15:57:25+01:00",
+  "sha256": "b6b7b93ca28f93f654bd2a6f6e842639a64e309142c471a8e941fdf3c0305b8a"
  },
  "crm-implementatie-hovenier-5-dagen": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "1334a80c88d0cc54ce90183c8098baf7ea2f785c6040f4ca7338924177a85616"
+  "lastmod": "2026-11-15T16:15:18+01:00",
+  "sha256": "ada7b61def8bb0e7adc7b53fd275fcdaaeba10e2636122579b2b508f1614c57c"
+ },
+ "digitale-werkbon-hovenier-papier-of-app": {
+  "lastmod": "2026-11-26T08:05:09+01:00",
+  "sha256": "a5bdc02136fc22c45849330848e82115d1a81cadb9f02a7a882a4f5900f4cd48"
  },
  "drone-content-hovenier-meer-tuinklussen-video": {
   "lastmod": "2026-11-12T19:31:13+01:00",
   "sha256": "75aa5b00895ee5ff93d42dda07163180182c9f4f5d02be874a45df4386dc7480"
  },
  "elite-hovenier-app": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "ecb635be30cdf2b85bb8d9ca4fb43bd713111c8010dc44f178c2db0177ed68a6"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "5a9ed4f2e34d08b0ee34eec4cdbd77ac1b0fc0a1b42516ae4939497b55ab2ce2"
  },
  "email-marketing-hovenier-seizoenstips": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "7486fe17c1ff786baed9578d4c1742cdc696b278aaefc1c501b529856e9ef430"
+  "lastmod": "2026-11-20T15:57:25+01:00",
+  "sha256": "6e9c19e7080e52e5c3c09dbb407e5ca3562de0717c23f8efd17134d4663af730"
  },
  "facebook-advertenties-hovenier-klein-budget": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "9c5d8b884d1d8e05818b8909a429caa32d351b78d1e6decc2cf948508e8d2da6"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "c6ec826f15e27559816ce7d690c597684dbf466f0335b6747dc0c26627d0d6a4"
  },
  "google-ads-vs-seo-hovenier": {
   "lastmod": "2026-11-12T19:03:04+01:00",
   "sha256": "3c9b8b3eada7a1a0add4c6856aa4548e6031a3b6fe1f8af5bcfaee018f927046"
  },
  "google-bedrijfsprofiel-diensten-hovenier": {
-  "lastmod": "2026-11-12T19:03:04+01:00",
-  "sha256": "aa99dfa6005550a4765e2071716745cc9b10f5682db905985d9161ebf9924503"
+  "lastmod": "2026-11-20T15:57:25+01:00",
+  "sha256": "6bbae617647843426f099d33aa02485898101d751bd397e090236f48f0ff4d45"
  },
  "google-bedrijfsprofiel-fotos-voor-na-hovenier": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "56fe69f113bd44db26b2c92f688a000219f94dcd3bc2eb32131e6eb4ccbe6f55"
+  "lastmod": "2026-11-20T15:57:25+01:00",
+  "sha256": "d434e3ecbe4335a98e612327c19df681143b9ca996185a3af0fa23fc17c080e6"
  },
  "google-bedrijfsprofiel-hovenier": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "088c49c39e6ed20bc41ffe64f5088bd32908c4dda2e7abc53df8a06a07504d7a"
+  "lastmod": "2026-11-20T15:57:25+01:00",
+  "sha256": "f54b7bc803dc6292c69723cd5e3431f2b7b261f8db9e3882296ce4a6294456c9"
  },
  "google-bedrijfsprofiel-hovenier-invullen": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "58739ca9e99ec88d59395fd33206a9c96fdb9d5e57f02ac39ecac09be88e6bef"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "bb968b75d8a7681840c80cecc9a356f760b32935400b6ea8eb9adea8de6b63ab"
  },
  "google-qa-sectie-hovenier": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "62ddfd6559f29d5123f0a51d658dfb9f38ca7fe078c9b71eb80f813c0ee3a6af"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "04d7a686801af9118dd5cc478087c7aaa1d3202f4d7296d15522ef0b85a53cda"
  },
  "hoe-ai-hoveniers-helpt": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "980dfffa04f783f73a694251cc07e72f73309c0770eca654778631d0ba5e90ba"
+  "lastmod": "2026-12-18T00:42:24+01:00",
+  "sha256": "e2d0ff0dd24f875d990eace5e0250004447afccecb485020f390ec8545c9fa4f"
  },
  "hoe-hoveniers-meer-klanten-vinden-via-google": {
-  "lastmod": "2026-11-12T19:03:04+01:00",
-  "sha256": "2846d1000f8f7a47a8a955ab0fdfc9109812c3849da89715cd05a27c87ffc057"
+  "lastmod": "2026-11-20T15:57:25+01:00",
+  "sha256": "208f8e5dd728490ebe479610afe091bef95504b666b467eda4e4841b72a942d0"
+ },
+ "homepage-rankt-servicepaginas-niet-hovenier": {
+  "lastmod": "2026-11-26T08:05:09+01:00",
+  "sha256": "d40498311f92e3dd8bfab72615ea4f7fd72e19cfbdb45b8474b2c9f72ad97a8b"
  },
  "hovenier-aanvraag-opvolgen-meer-tuinen": {
-  "lastmod": "2026-11-12T19:03:04+01:00",
-  "sha256": "19d5104c5a3240d454c6b5961e3306f6bc92938ce45e894f6d48848fefe6e98d"
+  "lastmod": "2026-11-20T15:57:25+01:00",
+  "sha256": "a3f2ccb33a15b5a90d1fd6c083ea1a6f92f1bf719fd16f997a98f206188cdcd2"
  },
  "hovenier-branding-jaarcontracten-klanten-binden": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "5ed704ee8daa8be33ded5a6be2278bddcc97e3bb05de2e4c89706413e01d7645"
+  "lastmod": "2026-11-20T15:57:25+01:00",
+  "sha256": "7748e7b173d455d392aae489466f9dc772bfd9d8dd316d56227d739d0cb0fe05"
  },
  "hovenier-chatbot-wat-moet-hij-kunnen": {
-  "lastmod": "2026-11-12T19:03:04+01:00",
-  "sha256": "7ba0b6c39ea8d2afe9d27cde0db1c7cbd592db54a9453685466e530d6bcc40af"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "b04f9893123844e539f53e28db65cbea3d53d3eaf6ec3970bf248089a9a66810"
  },
  "hovenier-reviews-google-verzamelen": {
   "lastmod": "2026-11-12T19:03:04+01:00",
   "sha256": "f994ec298d30c2d143bec601545ea3278958069a5addbdef6eba402b79780f8a"
  },
  "hovenier-software-planning-offertes-crm-een-systeem": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "87008164120228c7b1e28b6b5bf2194c0c7747316b663dda0fc59cc26f1c8ac5"
+  "lastmod": "2026-11-15T16:15:18+01:00",
+  "sha256": "acb1de1884c0788b8ef2b013c8d49762643bdfcfb2d52d4a71288b1737c8f6cb"
  },
  "hovenier-vindbaar-chatgpt-ai-search": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "54d523e43df8cb62b5820b23097dccd53f024c5b3559e4e96b771e27dbd0a6d7"
+  "lastmod": "2026-11-20T15:57:25+01:00",
+  "sha256": "9c3b251bc94e96239e7ea62259573b9bf3a3d59af3be050efd753375132b8c05"
  },
  "hovenier-vindbaar-google-tips": {
   "lastmod": "2026-11-12T19:03:04+01:00",
   "sha256": "508eedcf93cde032a8bda08af8b9aacd3ec632cc8071005240dea3f7a49b4d0f"
  },
  "hovenier-wintermaanden-omzet-behouden": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "d969b85e49f190df13ec3dec05869d4559f9dbd890aad19eb1e4b0f565f3bdc6"
+  "lastmod": "2026-11-20T15:57:25+01:00",
+  "sha256": "0f957be9cd7f9c05abefcea6298e4f99a161696ec83c648323bf3184933f0150"
  },
  "hovenierai-vs-personeel": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "a08d8eef7d8a2cdb3c41c730c94d4af105944ebb890e3975a81ba55f137f1d84"
+  "lastmod": "2026-12-16T04:43:14+01:00",
+  "sha256": "621434af7f97714b5cf0da14818e697e30689c01d66d9f58751dffba4991d184"
  },
  "hoveniersaanvragen-kwalificeren-snel-triage": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "2e28d9e2e3f6e7f1b2bf86d07dee1d220b337614f5d4ab7a514a08c8d30c04bf"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "5ddf6845c3dc1a8b08d67100005299a82cdb85213848cbf9120753492d6b7bf4"
  },
  "hoveniersbedrijf-automatiseren": {
   "lastmod": "2026-11-12T19:31:13+01:00",
   "sha256": "154ac9ccd7f9b4f078e0557c7c87cd5cfc78e36dad80758d35c2036a4a3a2b58"
  },
  "hoveniersjaar-plannen-vier-seizoenen": {
-  "lastmod": "2026-11-12T19:03:04+01:00",
-  "sha256": "36ae39adcd6c3d61b21121da42e9c549d8f9b7e0b4655d933bf509d8d9f7a7f6"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "acec70ccbd0d8d9d3a57dfd0dee4f512f3151eb7c836aa073462bb5ecb5aaabe"
  },
  "hovenierwebsite-offerte-machine": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "c0d2a65d83bdec73fbe90c0696dd71ab6e28fc279a5de4be97741dad1d448622"
+  "lastmod": "2026-11-20T15:57:25+01:00",
+  "sha256": "849600ecd0891ce84d37701019305b060e1d39ad6ee4ef278fe3ea12773fff66"
  },
  "instagram-carousel-hovenier-voor-na-10-slides": {
-  "lastmod": "2026-11-12T19:03:04+01:00",
-  "sha256": "899aa416e39a2068d470d88e87dbce31dc9f3613014cf097f60dda2b429e8b9e"
+  "lastmod": "2026-11-15T16:15:18+01:00",
+  "sha256": "b5cd9510360a425344580961177628be9d784939d3db4a3085496ccb419d05ba"
  },
  "instagram-contentkalender-hovenier": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "40f909ee7379deb4efbf99b4d547938186073d35ee4594a3035175179f83affa"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "d59398b1e87fb8fcd561207b1d5437dd48db412ede9cb316fd940877424ac4c6"
  },
  "instagram-reels-hovenier-formats-die-leads-brengen": {
-  "lastmod": "2026-11-12T19:03:04+01:00",
-  "sha256": "2cf2058c427f5330c8e340d96442e71e32dd464ab669814f08f7dac94f2f5025"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "07411cb49f96f349b0d87d60b0108dfdf8b08dd14c38e5b55bc5f7585b6add8b"
+ },
+ "intake-formulier-hovenier-7-velden": {
+  "lastmod": "2026-12-16T04:43:14+01:00",
+  "sha256": "e758aaa9c83a7dd6573357af4810d5631779014b6b54edc8a52cda1b3b2b9832"
  },
  "kap-vergunning-aanvragen-hovenier-sticky-service-klantcommunicatie": {
   "lastmod": "2026-11-12T19:31:13+01:00",
   "sha256": "57d91a90599bca9ae7dd3650a2cd0327f11d56bd5e6a3908d7b9020f86d0a6db"
  },
  "klant-komt-niet-opdagen-hovenier-wat-nu": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "05c705eddc8f7f907c6f8dd3e36df008ea4d7db4663ef72796caf26f8a346a2d"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "a858898c7b677802b141b09cdb0e50b90f801464aa9fac622eaff3dd301967c5"
  },
  "klantbehoud-hovenier-vaste-klanten": {
-  "lastmod": "2026-11-12T19:03:04+01:00",
-  "sha256": "0013b561a0e2f3d47f1f98816cc01595625c101e4e0bc477bb0e469138d5d5d1"
+  "lastmod": "2026-11-20T15:57:25+01:00",
+  "sha256": "379c447cb8bd4d022a0900b437ffe50432cd555ceaf39efd12e5d27e244e5423"
  },
  "klantcommunicatie-hovenier-nazorg": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "d0a80c244d3e2e214172f6ec772faf6984a3c249c099b5af052ba2c2e99c0694"
+  "lastmod": "2026-11-20T15:57:25+01:00",
+  "sha256": "b94f7827c0108b12079b0b07ee87d018fb8cd001a3eb323f4dcbab58b5f370eb"
  },
  "klantkaart-per-tuin-hovenier-stop-excel-chaos": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "efb4fc68cf79b4c66d76d656fbd29c1273d3af5aa84cbb0a94e21c8cc731de62"
+  "lastmod": "2026-11-15T16:15:18+01:00",
+  "sha256": "fc9d3d56773798c0cc7d1a5bfb02d1c2f82ca639dbea2c485e48774d011d893d"
  },
  "klantsegmentatie-hovenier-3-klanttypes-flows": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "a71a5bbb094ba8112b2596c6321eb60c61a003b4e6e100e143f99fc848d8f56d"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "436f22680bdb033d474bbd71cd2e7c16d4e6840c7bbd856b651dedd24a5fdb40"
  },
  "klanttevredenheid-meten-hoveniers-3-methodes": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "c7d9184307b582b7796291ca0f2751ce76b389db6100515bb00521c441a6826f"
+  "lastmod": "2026-11-15T16:15:18+01:00",
+  "sha256": "a43a85485be26287fc4acca1243544c0cbe6a21adb0853f8a4007f39506bbc97"
  },
  "lead-opvolging-hovenier-aanvragen-omzetten": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "3354ee26b4b69a1eb9a2cd4726bce509612b57ea24fac689967a8d57ee97e07d"
+  "lastmod": "2026-11-20T15:57:25+01:00",
+  "sha256": "1f48ac235ad7620ee3cd97357c459279e1784ac189c0eafaf3df70044885f474"
  },
  "leadgeneratie-hovenier": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "f4a37f11f03ee95dc6e4151d698b143287c09bfc36337a8611eedec8e4dd4698"
+  "lastmod": "2026-11-20T15:57:25+01:00",
+  "sha256": "893827612a074128782eff081f0ae5cf0929b7d1bda8b3a5c85ab28406900480"
  },
  "leads-opvolgen-hovenier-offerte-klus": {
-  "lastmod": "2026-11-12T19:03:04+01:00",
-  "sha256": "eeca499bbb8c9543f7031a48da4797fd50b3a0a799114bd0ac280cd837a8736d"
+  "lastmod": "2026-11-20T15:57:25+01:00",
+  "sha256": "199f5b71274c7541bc3e69da65f4f04e53f2ef41689d07e7bebcbdb62ed2d85b"
  },
  "live-chat-of-ai-chatbot-hovenier-website": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "891eb2773136fd31131a0367fb206774d4747a9863210fe7281aba41f662b6e5"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "f5d779674e63ffccde0cc1802ca6597ced02ff49121eff4f10edf7071103fe3c"
  },
  "lokale-seo-hovenier-tuinklussen": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "2aa3062708f2411dca2286d83c8d9541f0d2e201f8a758e0c877ae442036590b"
+  "lastmod": "2026-11-20T15:57:25+01:00",
+  "sha256": "973989cc9f253375b125342c55a6214f36e67e6529ce8db80c09a30dfcad43e2"
+ },
+ "map-pack-hovenier-meer-dan-reviews": {
+  "lastmod": "2026-12-07T02:25:13+01:00",
+  "sha256": "cf41a5427e15efd168b842ce450f49975617ad32d77a89dfc2d59f95b1a218e0"
  },
  "meer-google-reviews-als-hovenier": {
-  "lastmod": "2026-11-12T19:03:04+01:00",
-  "sha256": "c5866f869e79cfec268507df46ff23b7914b5a7a798ca9b913ad961994080c66"
+  "lastmod": "2026-11-20T15:57:25+01:00",
+  "sha256": "e100f2070725195ae0bb54e51697e2d9e5786211933782d637f5487b0955d4b1"
  },
  "meer-klanten-als-hovenier-jaarrond": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "271355e661fa10226d9fe76482961697a2ed199f56aaf9824277ece60fec9409"
+  "lastmod": "2026-11-20T15:57:25+01:00",
+  "sha256": "c2f440656bc34cddc15f1648001f0fc33f25930cd788db03182e5735a8ba9b39"
  },
  "mond-tot-mondreclame-hovenier": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "0b90f88a12955e5ac5889d121796cf4861008ee4211adfd01d8dd182aa24964c"
+  "lastmod": "2026-11-20T15:57:25+01:00",
+  "sha256": "aa8cb66772cdfa91f404bd9c879ff5af57bae281bafae437ddb6a74365e3ef6a"
  },
  "multi-medewerker-crm-hovenier-tuinnotities-synchroon": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "e9c61d24d42a9188dd1e77c682268f44a4042a9b987700df5796c3564f2ad684"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "bbc3d5134c777acbe12c3e9984f9bae9c0a21043d951aaec78b2373c124b1f61"
  },
  "nazorg-protocol-eerste-30-dagen-na-tuinoplevering": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "b01af472be91f7b23361804c5998005a0ba3f4fc1b4e2dc389b6b7e0cf4bcd29"
+  "lastmod": "2026-11-20T15:57:25+01:00",
+  "sha256": "b13b2a0701d3e7f0508f1d0c59dd6e52557486e34da738f386fbda4c4a9f3e70"
  },
  "negatieve-review-hovenier-reageren": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "bbfb0ff0469285471a48d109760126c8592202c172ecf9729cc64fb19e7eac80"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "358dc62f757a1f774d7b6c6bfe941f950856463e7d1ecb5f86b53390c8f42b6a"
  },
  "nfc-review-kaart-hovenier-google-reviews": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "2543769f74bc628f15bd47072cd0acb547e2d58c65f43cd72623bda21aa84c7b"
+  "lastmod": "2026-11-20T15:57:25+01:00",
+  "sha256": "58b7d0eebf0b58d16d4bf51f7dadfd749d7a26d6fd6471c30ab3a94a94476a3f"
  },
  "no-shows-voorkomen-hovenier": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "dc5f95e2f2254fd8c22473cb429eeadfd67bd2acd01714d0c81b023217fe58cd"
+  "lastmod": "2026-11-20T15:57:25+01:00",
+  "sha256": "373dc9828f4b661cf633ada0f736fa76293ef810cead7dec56c18b58c9f8c8a9"
  },
  "offerte-template-hovenier-7-vaste-onderdelen": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "d27c7258d55508961e437c03c46c24693d5462f2bd20c3855cf3c0a34e23f3a0"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "30e00db3d3f07e77343bdda904c5face572c4674e8669c5b2404b4907bb9197c"
  },
  "offertes-hovenier-meer-tuinklussen": {
   "lastmod": "2026-11-12T19:31:13+01:00",
   "sha256": "beb905301d11defb6cd485dc632a3e87d54ac6bf7014fc53878bf3a81005b990"
  },
  "onderhoudscontract-aanbieden-na-aanleg-mailmoment": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "0f6cd3cf83879ea3b59a4b83ad597d80b77c2391a6540778e08df4b276be7832"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "3be42e644036127e8b851a31129a08f72aeb2594b9cd5281c15f9b2492c7c148"
  },
  "onderhoudscontract-cyclus-hovenier-whatsapp-flow": {
-  "lastmod": "2026-11-12T19:03:04+01:00",
-  "sha256": "e4a70d798740b6a8d5cc4e91f4ab4ca6a8803eb3bff48c9b0f569e66eb346f9b"
+  "lastmod": "2026-11-20T15:57:25+01:00",
+  "sha256": "48abab36f723dce90570f4fc862e4e5ca9ec9047d8d834bc7793bf785346f552"
  },
  "onderhoudscontracten-hovenier-vaste-inkomsten": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "8781415973ea38a8c265a308ad18d3c4187f1abbb361f177ce3f3c8f37705e06"
+  "lastmod": "2026-11-20T15:57:25+01:00",
+  "sha256": "900f27019f29c50f22aadb502bfd03b1e49257c7d077e8060dfec16c4e72db73"
  },
  "onderhoudscontracten-hovenier-website": {
   "lastmod": "2026-11-12T19:03:04+01:00",
   "sha256": "bb187f2877774619f6b3e1c37f71acb0dadff94a2ba976779b79a75255f7ca44"
  },
  "online-reputatie-hovenier": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "967635df6c6630afd676656a37458fca60b92388348380212c1d19bf38c29580"
+  "lastmod": "2026-11-20T15:57:25+01:00",
+  "sha256": "6dc7c99b441194b5744b2001e7d7999321898860a59829ada4dc0101fab6ef88"
  },
  "overbooking-hovenier-slim-plannen-volle-werkweek": {
   "lastmod": "2026-11-12T19:03:04+01:00",
   "sha256": "b4f1f6b3c6efd7cf8a816a73e805c48e39f3da46e59d59ee6f909089a9344c70"
  },
+ "personal-branding-hovenier-eigenaar-herkenbaar": {
+  "lastmod": "2026-11-26T08:05:09+01:00",
+  "sha256": "fecda7d4d8fbf24f5c5adaca551ed17f71c968ed09d78a877c0bb4b548de7ee2"
+ },
  "portfolio-hovenier-opbouwen": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "0edb00045dcad002b6ea51e104d02a581982e62db568d008dffd43e80c39710f"
+  "lastmod": "2026-11-20T15:57:25+01:00",
+  "sha256": "1b9a7c71d38b19f98effc65c8171f7f6579f2fe7520eb39897a6fbabef0a7aa1"
  },
  "projectbord-hovenier-meer-buurt-aanvragen": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "f04cdd3c60f414368b81f1b6daf31fbefc4ca6eae372be23f39eee0dd99e54c2"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "da0f180f263ee834ab5cb78b57570132efd40c2271850772979f634c53fc6948"
  },
  "review-hardware-hovenier-3-locaties-getest": {
-  "lastmod": "2026-11-12T19:03:04+01:00",
-  "sha256": "46e34439361de7847f3280f8035a93576a22ce4aa78a8482d2d0714b577e7093"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "020d6bfa0f3d966ed8c89979683d213c04eef3c799df3102a0a4d0c0d7c95266"
  },
  "review-respons-automatiseren-hovenier": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "19e80a2eca5e3bd2db0e4c0ec4279959aa7c9814246c4727eb3fd7021639efa4"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "76fb74a8f5db0fc37a5c9ea999a284b5e35358ab3107079a2aafd8bf2a44706b"
  },
  "review-strategie-hovenier": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "47cf4f6a51992af80d991f723e832d677119353e542051d8d8559d72ff0269b6"
+  "lastmod": "2026-11-20T15:57:25+01:00",
+  "sha256": "bc6d5ce37df2da7a2dc0aa0c7c61716f9467542b352cb319f06578665c46390a"
  },
  "review-timing-hovenier-welk-moment-na-de-klus": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "8743f9ea757356a49fb0f100118dd9d64c8006ab21f984ae04a218968f265f53"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "78078c024501419b8617b27c407bb5c011035ebcf1dd23608e6453d8c7bfe9bf"
+ },
+ "reviews-vragen-onderhoud-of-tuinaanleg-hovenier": {
+  "lastmod": "2026-12-21T01:32:11+01:00",
+  "sha256": "b2068f84edd6e9291b4d7441d134a33bf1571a2b6b0e285ebeac5aff3af52e5b"
  },
  "routeplanning-hovenier-voorjaarspiek": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "7882db03a6c678995cf3630a93e95eefece9146d2e6a4bc09ca13b51cbd3daee"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "b08a9562e8ab10c91477daf676df3c1973c3ef321f205cc720a7e03baad08ed9"
  },
  "samenwerken-als-hovenier-partnerschappen": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "575113ab7f79f56c31eaa4707e69e7340b3a52f4fc02020fdb0ebdbfe2a8670f"
+  "lastmod": "2026-11-20T15:57:25+01:00",
+  "sha256": "363b726c8184b956c9038cccc15d4b13d130f2befe5290ca83f6fc0f7dd1af15"
  },
  "schema-markup-hovenier-seizoensuren": {
   "lastmod": "2026-11-12T19:31:13+01:00",
   "sha256": "4f4836d7d1267efcd3d7c81c7184017f03c38b3ef0fe16fdaf271923376be567"
  },
  "seizoensplanning-hovenier-heel-jaar-werk": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "38b571427183e0d3d7774ce620d94cdae6a90c4f04e66e669c5383b3f44ac69a"
+  "lastmod": "2026-11-20T15:57:25+01:00",
+  "sha256": "497c222d2ef893c91873a6da69deda375e6c12aa6b315644c0513dfc34234473"
  },
  "social-media-hoveniers-tuinprojecten": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "6c60b02a1b53680169105a415e727b197470b241be7ce9c2774125270fd2deef"
+  "lastmod": "2026-11-20T15:57:25+01:00",
+  "sha256": "833aa0fcb85db9b7c6cd2aad2bec780f574ee4af8dba5a06adad1a99f4fa19e3"
+ },
+ "software-groenvoorziener-eisen-bij-groei": {
+  "lastmod": "2026-11-30T02:11:12+01:00",
+  "sha256": "bcf9865211e79712606f49e3aac069cdd196dec7c63cb87514111147ec1f7786"
  },
  "software-overstap-hovenier-parallel-draaien": {
-  "lastmod": "2026-11-12T19:03:04+01:00",
-  "sha256": "c25a25fb640040b2bd6909966eac4d7ba5937c62c2e6c2edda94d2010b76fb5c"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "f112d6733824518d7fa8ed77e58088fe9fca17fd8afea19a87db1728b4c6b7df"
+ },
+ "specialiseren-als-hovenier-niche-kiezen": {
+  "lastmod": "2026-11-26T08:05:09+01:00",
+  "sha256": "d820a549cb70697111bda94cf495c96a11698814c903dc45a1c6e65afcdc23ad"
  },
  "spoedaanvraag-of-standaardvraag-ai-routing-hovenier": {
-  "lastmod": "2026-11-12T19:03:04+01:00",
-  "sha256": "da70b36b7a6715f1a798667a5a4bf1951e01be3f0d202acd18cd67aee8af7524"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "0136ac4ac733beefde20dcc04e123e53854afd7c6d1cf0ac15ad18b28cb30e66"
  },
  "spoedtarief-hovenier-avondtarief-uitleggen": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "55c5a7c283be6531fee7343568a984dd2084014f86c80311ac6bb00c1ca3da88"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "b276a844f37b10c00d57ade10fdbed04c762809815d32c47c44f1cd2469dd6fa"
  },
  "stadspaginas-hovenier-ranken-zonder-duplicate-content": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "dfddcf4750ca62eae17235a685fe68f6f4943cd948f04702a8b5a21298e03f6a"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "359d7980366f3a36823962498a4ac28859455c40f13400ee07d3a69b51d12a2e"
+ },
+ "telefoon-doorschakelen-ai-hovenier-schema": {
+  "lastmod": "2026-12-09T03:37:15+01:00",
+  "sha256": "57ffae80bc0476193ec758ff0d75cfc501d22b785e0da81b312bc3487c857635"
  },
  "tiktok-voor-hoveniers": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "29ae59734ef1d7b272bc8843be2a081e908f9dedf0f4fd365d49a3181d3616d9"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "7eb5881ec4d1b2919d9110dfe8fb5bc73cf5a46a2ecb8b32bb2306e1056a4a2c"
  },
  "tuinprijzen-website-hovenier": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "59072833cfd778839cf043223a88f7e888d2e73ab26c39dea12b16ec07b81649"
+  "lastmod": "2026-11-20T15:57:25+01:00",
+  "sha256": "57d5c75df00af84cc130f1c250e3448cfb1d09b91def7a82a0b8af12c7f4be56"
  },
  "urenregistratie-hovenier": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "cd155107b939f0e1811669f3614703c40ce5fcdf4051a61ee739e202914165bd"
+  "lastmod": "2026-12-04T03:02:05+01:00",
+  "sha256": "381e9164e39f7eadad1acb9200d7c16eb949e9ec7668575f51a8cd598ae26ea7"
  },
  "verduurzaming-hovenier-wat-klanten-voor-betalen": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "382427a2f0b8b8680d7e88a10e95e1eca29d52ece865132f1d6dbbf4fbf5bc41"
+  "lastmod": "2026-11-20T15:57:25+01:00",
+  "sha256": "fd3a2082d0c64ab862befa02073d99c5598bf32db24066347ba0acc93f98a323"
+ },
+ "voice-ai-call-center-hybride-hovenier-voorjaarspiek": {
+  "lastmod": "2026-12-02T00:59:10+01:00",
+  "sha256": "23b5f9027aff871c2fea28a25a6e7c5dbe585d98ccc5f7244f4465111effc7eb"
  },
  "voice-ai-vs-voicemail-hoveniers": {
-  "lastmod": "2026-11-12T19:03:04+01:00",
-  "sha256": "09cb2d0789ee429f2216c69ab9f066b9415825861f10dae529161de677f807b1"
+  "lastmod": "2026-11-20T15:57:25+01:00",
+  "sha256": "37b4f376efe0933a2592c0bc548e73d67e012bf28f5eac138e0a47aa32ae88ac"
  },
  "voorjaarspiek-hovenier-agenda-strategie-maart-april": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "b255cde3bc05e35e094261350148b53494860958d9413d6109ecffa9aac306ca"
+  "lastmod": "2026-11-15T16:15:18+01:00",
+  "sha256": "1b4e9779f32c456d71b81be8188dedba3b17d78623c942ce293ac9abd1eece7e"
  },
  "wat-een-hovenier-website-kost-prijsniveaus": {
-  "lastmod": "2026-11-12T19:03:04+01:00",
-  "sha256": "b0acbf28fc86223825db20e6c22d0075e326146b76a7c2b1b2f4dbdf5d07f8b2"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "f0699ffcf97760507fe07b047c19119baad5cadf61c9e2c381b626053741dd45"
  },
  "wat-kost-ai-automatisering-hovenier": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "9ba891be1b62dc77aaf8f3f10fab2b7cfabe28112f71c4be4254e970f14a465e"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "6c3ce523366f0eb9f48504d9c8186fda173108f3df3b4ae26cc6ffd290f62f8f"
+ },
+ "website-laten-maken-hovenier-aanleveren": {
+  "lastmod": "2026-11-26T08:05:09+01:00",
+  "sha256": "b4ea2f2d333a69c715cbb1d2a0020917ae996366b22b1c5f9f11ca7994280c14"
  },
  "werk-verdelen-hoveniersteam-piek-dispatch": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "df560335a4e0b1f2ab57a7f8c9b8242430f9fb68f07a946855c79155c4365bee"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "bdf42fa66a8fa155ecc0c12a27d319b869fa58fadee0a4b11cc736e9df5f20fc"
+ },
+ "werkbon-app-kiezen-hovenier": {
+  "lastmod": "2026-11-26T08:05:09+01:00",
+  "sha256": "9787eb52de4ab46e8731beb4cbd30512756e89a748f86024cb03b96548383433"
  },
  "werkspot-alternatief-hovenier": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "9e9c23e0e42d7e3fa69612cfa4debdc4ee781f8c42df329ceeb44f7107d4eca9"
+  "lastmod": "2026-11-20T15:57:25+01:00",
+  "sha256": "88329332adf89f89c74a6a69c75c46b61b90a15d263ffa2eedf9ac4042c1a700"
  },
  "werkspot-vs-hovenierai-welke-levert-meer-op": {
-  "lastmod": "2026-11-12T19:03:04+01:00",
-  "sha256": "5528c3f5dd5166e6a00e1c5ba068465127762a1d8b92f74decebe73984ddc696"
+  "lastmod": "2026-11-20T15:57:25+01:00",
+  "sha256": "79f79fa75cffe70df1b3be664312e5618e46b1390c1d8c0f1d0f2fdcfbf4c406"
  },
  "whatsapp-business-hoveniers-opzet-broadcasts-seizoens-flow": {
-  "lastmod": "2026-11-12T19:31:13+01:00",
-  "sha256": "572936a3deed5d536d69f517205241f37fdb64cdac509c1fef93e85e5596f013"
+  "lastmod": "2026-11-15T16:15:18+01:00",
+  "sha256": "9c97044c5250c475c1ee627d5baf74263c8e3c9a802716547af0ffc2ff56d47f"
  },
  "whatsapp-chatbot-hovenier-avondaanvragen": {
-  "lastmod": "2026-11-12T19:03:04+01:00",
-  "sha256": "1c1d2b0d385211a2beaff22d92159ae10be2eccd74656520a97ccec40bf9e860"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "a5e1ba9880fcacec2f9cd85b37041be3a68810d251fb48a69fdf88344664d9e9"
  },
  "whatsapp-flow-hovenier-aanvraag-tot-review": {
-  "lastmod": "2026-11-12T19:03:04+01:00",
-  "sha256": "cf56efa598bb2d24f5164ed3da2c502fd2436b622a00901dab0762467fe6b37d"
+  "lastmod": "2026-11-15T16:15:18+01:00",
+  "sha256": "898dc2f6d8bfef72b67604bd44f6e3b362bd587e1dc93396f54e540d4800c334"
  },
  "zelf-digitale-werkbon-maken-hovenier": {
   "lastmod": "2026-11-15T09:56:44+01:00",
   "sha256": "249c0aecba57a03c52d640839366c96b49ca49897bf9e8e5fa236e00dbea6bb5"
+ },
+ "zware-tuinfotos-trage-site-hovenier": {
+  "lastmod": "2026-11-26T08:05:09+01:00",
+  "sha256": "6e8e68eb2283f11d769105fbbd95716f4f8b479170e0e9ec90f3f75f48b4297b"
  }
 }

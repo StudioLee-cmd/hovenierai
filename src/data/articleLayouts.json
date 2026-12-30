@@ -1,0 +1,18 @@
+{
+  "marketingdoel-hovenier-aanvragen-voorjaar": {
+    "cover": "last",
+    "position": "wide",
+    "quote": "wide",
+    "related": "after",
+    "summary": "first",
+    "table": "wide"
+  },
+  "terugbelverzoeken-bewaken-hovenier": {
+    "cover": "left",
+    "position": "right",
+    "quote": "wide",
+    "related": "after",
+    "summary": "first",
+    "table": "wide"
+  }
+}

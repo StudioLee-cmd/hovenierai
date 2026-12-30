@@ -5,6 +5,7 @@ const WRAP_OPEN = '<div class="article-scroll" data-article-scroll style="overfl
 
 export function scrollableWide(html: string): string {
     return html
-        .replace(/<table[\s>][\s\S]*?<\/table>/g, (table) => `${WRAP_OPEN}${table}</div>`)
+        .replace(/<table[\s>][\s\S]*?<\/table>/g, (table, index, input) =>
+            /class="blog-table-scroll"[^>]*>\s*$/.test(input.slice(0, index)) ? table : `${WRAP_OPEN}${table}</div>`)
         .replace(/<pre(?=[\s>])/g, '<pre style="overflow-x:auto;max-width:100%"');
 }

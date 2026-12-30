@@ -24,7 +24,7 @@
   "sha256": "ac40d1270cceafa60e7257889cd2433019e2a82f0da02aa3232643b64d428a83"
  },
  "ai-telefoniste-voor-hoveniers": {
-  "lastmod": "2026-12-28T03:02:28+00:00",
+  "lastmod": "2026-12-28T04:02:34+01:00",
   "sha256": "ecbf96124b422eb637b6fa63bfdc03ee48d37faac9576da7312f6e9c9908487b"
  },
  "ai-voor-hoveniers-slimmer-offreren-meer-klanten": {
@@ -235,6 +235,10 @@
   "lastmod": "2026-12-07T02:25:13+01:00",
   "sha256": "cf41a5427e15efd168b842ce450f49975617ad32d77a89dfc2d59f95b1a218e0"
  },
+ "marketingdoel-hovenier-aanvragen-voorjaar": {
+  "lastmod": "2026-12-30T06:42:31+00:00",
+  "sha256": "5435adc20766041df827347be769372a195821977870f0b4f759b80e0af82e88"
+ },
  "meer-google-reviews-als-hovenier": {
   "lastmod": "2026-11-20T15:57:25+01:00",
   "sha256": "e100f2070725195ae0bb54e51697e2d9e5786211933782d637f5487b0955d4b1"
@@ -378,6 +382,10 @@
  "telefoon-doorschakelen-ai-hovenier-schema": {
   "lastmod": "2026-12-09T03:37:15+01:00",
   "sha256": "57ffae80bc0476193ec758ff0d75cfc501d22b785e0da81b312bc3487c857635"
+ },
+ "terugbelverzoeken-bewaken-hovenier": {
+  "lastmod": "2026-12-30T06:42:31+00:00",
+  "sha256": "2411613fb67b3a3df815fdae3ba218e01c53109834ac8323c6e2643f95ea7384"
  },
  "tiktok-voor-hoveniers": {
   "lastmod": "2026-11-15T16:03:54+01:00",

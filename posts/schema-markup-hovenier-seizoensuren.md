@@ -1,134 +1,264 @@
 ---
-title: "Schema markup hovenier: seizoensuren in het zoekresultaat"
+title: "Schema markup hovenier: zo leg je seizoensuren vast"
 slug: schema-markup-hovenier-seizoensuren
 date: "2026-11-12"
-excerpt: "Je werktijden schuiven mee met het seizoen, je website vaak niet. Zo leg je als hovenier je seizoensuren vast met schema markup en test je of het klopt."
+excerpt: "Leg je seizoensuren als hovenier vast met schema markup. Bekijk hoe je winteruren, kerstsluiting en aparte uren voor snoeiwerk weergeeft."
 image: "/images/blog/schema-markup-hovenier-seizoensuren.jpg"
 authorSlug: "tim-van-der-lee"
-tags: ["Schema markup"]
+tags: ["Schema markup", "Website"]
 cluster: "vindbaarheid"
+updated: "2027-01-01"
 ---
 
-In maart wil iedereen tegelijk een hovenier. In december belt bijna niemand, en als er iemand belt, sta jij niet op kantoor maar bij een klant om een haag te snoeien of ben je even helemaal vrij. Je werktijden schuiven mee met het seizoen. Het probleem: je website weet dat vaak niet. Daar staat nog steeds "ma t/m vr 8:00 tot 17:00", het hele jaar door.
+In maart loopt je agenda vol en begint je ploeg vroeger. In december is de telefoon pas later bemand en tussendoor kan het bedrijf een paar dagen dicht zijn. Als hovenier kun je die verschillen vastleggen met schema markup. Dat is een blok code in het formaat JSON-LD waarmee je naam, adres en openingstijden in vaste velden op je website zet. Bij een seizoensrooster geef je per reeks dagen ook een begindatum en einddatum op.
 
-Met schema markup vertel je zoekmachines in een vaste, leesbare taal wie je bent, waar je werkt, wat je doet en wanneer je bereikbaar bent. Ook per seizoen. In dit artikel lees je wat schema markup voor een hovenier precies is, welk type je kiest, hoe je seizoensuren vastlegt en hoe je controleert of het klopt. Het hoort bij het bredere werk van [seo voor hoveniers](/seo), maar het is een eigen klus die je een keer goed opzet en daarna alleen bijhoudt.
+Voorbeeld: je ploeg vertrekt om 07:30, maar je neemt pas vanaf 08:30 de telefoon op. Zet 08:30 in het rooster als je de telefonische bereikbaarheid beschrijft. Spreek eerst af welke uren je op de contactpagina bedoelt. Werktijd buiten en bereikbaarheid voor klanten kunnen op dezelfde dag verschillen.
 
-## Wat schema markup is (en wat het niet is)
+Voorbeeld: in april ben je op zaterdag bereikbaar van 08:00 tot 12:00. In december is diezelfde zaterdag gesloten. Geef de zaterdag per seizoen een eigen regel, zodat je de weekdagen ongemoeid laat. Zet de kerstsluiting vervolgens apart in je overzicht. Die heeft eigen datums en kan midden in een winterperiode vallen.
 
-Schema markup is een stukje code op je website dat niet bedoeld is voor je bezoekers, maar voor zoekmachines. Een mens leest "Hoveniersbedrijf Jansen, open van maart tot oktober op zaterdag". Een zoekmachine moet dat raden. Met schema markup schrijf je het op in een vast formaat, zodat er niets te raden valt: dit is de bedrijfsnaam, dit is het adres, dit zijn de openingstijden, en die tijden gelden van deze datum tot die datum.
+Dit werk hoort bij [seo voor hoveniers](/seo). Leg de uren eerst in gewone taal vast en vertaal ze daarna naar code. Dan kan ook degene die de telefoon opneemt controleren of de datums kloppen voordat je webbouwer ze overneemt.
 
-De woordenlijst daarvoor komt van schema.org, een gezamenlijke standaard die door de grote zoekmachines wordt gebruikt. Google leest het formaat JSON-LD het makkelijkst: een blok tekst in de code van je pagina, los van de opmaak.
+Voorbeeld: je ontvangt klanten op afspraak om 07:30 en bent vanaf 09:00 telefonisch bereikbaar. Een tweede contactpersoon neemt vanaf 08:00 alleen de storingslijn op. Gebruik op je contactpagina woorden die die afspraken uit elkaar houden. Kies voor het bedrijfsrooster de uren die bij de normale bereikbaarheid horen en bespreek eventuele afwijkende diensten apart op de pagina.
 
-Wat het niet is: een knop waarmee je hoger komt. Google zegt zelf in de documentatie dat het niet garandeert dat informatie uit structured data ook echt in de zoekresultaten verschijnt. Schema markup maakt je gegevens ondubbelzinnig. Of en hoe Google ze toont, beslist Google. Wie je iets anders belooft, verkoopt lucht.
+**In het kort**
 
-En het is ook niet hetzelfde als je Google Bedrijfsprofiel. Dat profiel vul je in bij Google zelf, schema markup staat op je eigen site. Het beste resultaat krijg je als beide hetzelfde zeggen. Hoe je dat profiel invult, lees je in [je Google Bedrijfsprofiel goed invullen](/blog/google-bedrijfsprofiel-hovenier-invullen). Hier blijven we bij de code op je website.
+- Kies het meest specifieke toepasselijke subtype van `LocalBusiness`. Google noemt `name` en `address` als verplichte velden.
+- Geef elk seizoensblok een begindatum en een einddatum met `validFrom` en `validThrough`.
+- Leg een volledige sluiting vast met `opens` en `closes` beide op 00:00. Knip het voorbeeldrooster rond de sluiting op.
+- Zet de beschikbare periodes van een dienst bij die dienst op je site. Houd de bedrijfsuren bij je contactgegevens.
+- Controleer de code in de Schema Markup Validator en de Rich Results Test. Gebruik URL-inspectie nadat de wijziging op je site staat.
 
-## Welk type past bij een hoveniersbedrijf
+## Wat schema markup voor een hovenier doet
 
-Hier gaat het vaak mis, ook in handleidingen die je online vindt. Je ziet regelmatig het type "LandscapingBusiness" voorbijkomen. Dat type bestaat niet in de woordenlijst van schema.org. Wie het gebruikt, schrijft code die een zoekmachine niet herkent.
+Schema markup is een gestructureerde beschrijving van je bedrijf. Een bezoeker leest op je site wanneer je bereikbaar bent. In de code leg je diezelfde afspraak vast als een combinatie van dagen, tijden en datums. Google documenteert openingstijden als aanbevolen veld voor lokale bedrijfsgegevens.
 
-Wat wel bestaat:
+Voorbeeld: op de contactpagina staat ‘op werkdagen bereikbaar van 08:30 tot 16:30’. Als die tekst alleen voor 1 november tot en met 23 december geldt, geef je die 2 grenzen ook aan de regel in je markup mee.
 
-- **LocalBusiness.** Het algemene type voor een bedrijf met een vaste plek of een vast werkgebied. Dit is voor een hovenier de veilige keuze.
-- **HomeAndConstructionBusiness.** Een subtype van LocalBusiness, bedoeld voor bedrijven die aan huis en bouw werken, zoals elektriciens, loodgieters, schilders en dakdekkers. Een hoveniersbedrijf staat daar niet tussen. Doe je vooral bestrating en terrasaanleg, dan kun je het verdedigen. Voor tuinonderhoud en tuinontwerp is LocalBusiness zuiverder.
+### Naast je Google Bedrijfsprofiel
 
-Wat je mist aan een specifiek type, maak je goed met de inhoud. In het veld `description` beschrijf je in gewone taal wat je doet: tuinaanleg, tuinonderhoud, bestrating, snoeiwerk. Je diensten zet je daarnaast op je eigen dienstenpagina's, die je met je markup verbindt. Zo weet een zoekmachine niet alleen dat je een lokaal bedrijf bent, maar ook waarin.
+Je Google Bedrijfsprofiel beheer je bij Google. Schema markup staat op je eigen site. Houd bij een roosterwijziging beide versies naast je contactpagina. Als je contactpagina een extra zaterdagochtend noemt, kun je dan meteen nagaan of de andere versies die zaterdag ook vermelden. Gebruik voor het profiel de uitleg over [je Google Bedrijfsprofiel goed invullen](/blog/google-bedrijfsprofiel-hovenier-invullen).
 
-## De basis: wat er minimaal in moet
+## Welk type kies je als hoveniersbedrijf?
 
-Google noemt voor een lokaal bedrijf twee verplichte velden: `name` en `address`. Zonder die twee kom je niet in aanmerking voor de weergave die structured data mogelijk maakt. Daarnaast raadt Google onder meer deze velden aan:
+Google documenteert `LocalBusiness` voor lokale bedrijven en vraagt om het meest specifieke toepasselijke subtype. Schema.org beschrijft `HomeAndConstructionBusiness` als subtype voor diensten rond woningen en gebouwen. Dat past bij het fictieve hoveniersbedrijf De Linde, dat tuinen bij woningen onderhoudt. In de typenlijst van Schema.org voor LocalBusiness vond ik geen LandscapingBusiness. Kies daarom voor dit bedrijf HomeAndConstructionBusiness en gebruik dat type ook in de code.
 
-- `telephone`: het nummer waarop klanten je bereiken.
-- `url`: de pagina van je bedrijf.
-- `geo`: de coördinaten van je vestiging.
-- `priceRange`: een indicatie van je prijsniveau.
-- `openingHoursSpecification`: je openingstijden, met de mogelijkheid om ze per periode te laten gelden.
+### Zet je diensten in gewone taal op de pagina
 
-Vul alleen in wat klopt en wat ook op de pagina zelf staat. Google is daar streng in: structured data moet een eerlijke weergave zijn van wat bezoekers op de pagina zien. Zet je in de code dat je op zaterdag open bent, dan moet dat ook zichtbaar op de pagina staan. Code die iets anders zegt dan de pagina, kan ervoor zorgen dat Google de markup negeert.
+Schrijf op je site welk werk je doet en waar je het aanneemt. Voorbeeld: je biedt 2 diensten aan, tuinonderhoud en snoeiwerk, en neemt klussen aan in 3 plaatsen. Noem die diensten en plaatsen op je contactpagina en gebruik bij het adres de gegevens van je vestiging. Je openingstijden beschrijven de bereikbaarheid van je bedrijf. Staat bij snoeiwerk een aparte periode waarin je opdrachten aanneemt, zet die afspraak bij de dienst zelf.
 
-## Seizoensuren vastleggen met openingHoursSpecification
+### Voorbeeld met aparte uren voor snoeiwerk
 
-Dit is het deel waar een hovenier echt iets aan heeft. Met `openingHoursSpecification` leg je niet alleen vast op welke dagen en tijden je open bent, maar ook in welke periode die tijden gelden. Daarvoor zijn twee velden: `validFrom` (vanaf wanneer) en `validThrough` (tot wanneer). Google zegt het letterlijk: gebruik ze allebei om seizoensuren te definiëren. Laat je ze weg, dan gelden de tijden het hele jaar.
+Voorbeeld: bij het fictieve hoveniersbedrijf De Linde kun je in het hoogseizoen op werkdagen bellen van 07:30 tot 17:30. De ploeg neemt snoeiwerk voor hagen aan van 1 maart tot en met 30 april en van 1 september tot en met 31 oktober. In die 2 periodes zijn de afspraken op dinsdag en donderdag van 09:00 tot 15:00. Op maandag 12 juli kun je om 10:00 dus wel bellen. Het eerstvolgende snoeiseizoen begint op 1 september.
 
-Stel: in het hoogseizoen ben je ook op zaterdagochtend bereikbaar, in de winter alleen doordeweeks en korter. Dan ziet je markup er zo uit:
+Zet elke afspraak op de pagina waar klanten die zoeken.
+
+- **Contactpagina:** ‘Van 1 maart tot en met 31 oktober zijn we op werkdagen telefonisch bereikbaar van 07:30 tot 17:30 en op zaterdag van 08:00 tot 12:00.’
+- **Pagina over snoeiwerk:** ‘Snoeiwerk voor hagen nemen we aan van 1 maart tot en met 30 april en van 1 september tot en met 31 oktober. Afspraken zijn op dinsdag en donderdag van 09:00 tot 15:00.’
+
+Schema.org beschrijft `hoursAvailable` bij het type `Service`. Je webbouwer kan de afspraakuren voor snoeiwerk daar per periode vastleggen, met de dagen, uren en geldigheidsdatums van de dienst. Houd de telefonische uren in het bedrijfsblok. Google documenteert `openingHoursSpecification` voor bedrijfsopeningstijden in Search. De documentatie over lokale bedrijven beschrijft geen aparte zoekfunctie voor diensturen via `hoursAvailable`. Zet de snoeiperiodes en afspraakuren daarom zichtbaar op de dienstpagina, zodat klanten ze daar direct kunnen lezen.
+
+## De velden die erin moeten
+
+Google noemt voor een lokaal bedrijf 2 verplichte velden en een rij aanbevolen velden. Begin met de naam van je bedrijf en het adres dat bij de vestiging hoort. Leg de contactpagina ernaast om te zien welke gegevens je als basis gebruikt.
+
+- `name` is verplicht. Vul je bedrijfsnaam in.
+- `address` is verplicht. Vul het adres van je vestiging in.
+- `telephone` is aanbevolen. Gebruik het nummer waarop klanten je bereiken.
+- `url` is aanbevolen. Gebruik de pagina van je bedrijf.
+- `geo` is aanbevolen. Dit veld bevat de coördinaten van je vestiging.
+- `openingHoursSpecification` is aanbevolen. Hier staan de blokken met tijden.
+- `priceRange` is aanbevolen. Dit veld beschrijft het prijsniveau en blijft buiten het roostervoorbeeld.
+
+Voorbeeld: je contactpagina noemt 2 nummers, een algemeen nummer en een apart nummer voor lopende klussen. Gebruik voor het bedrijfsblok het algemene nummer en zet bij het tweede nummer op de pagina waarvoor iemand het kan bellen. Zo kan degene die de invoer nakijkt de keuze vergelijken met wat een klant leest.
+
+## Seizoensuren vastleggen
+
+![Seizoensuren vastleggen](/images/blog/schema-markup-hovenier-seizoensuren-2.jpg)
+
+
+Met `openingHoursSpecification` leg je per dag vast hoe laat je opent en sluit. Met `validFrom` en `validThrough` geef je de begin- en einddatum op. Laat je beide datums weg, dan gelden de tijden volgens Google het hele jaar.
+
+### Voorbeeld met winteruren en een kerstsluiting
+
+Voorbeeld: Hoveniersbedrijf De Linde is van 1 november tot en met 28 februari op werkdagen bereikbaar van 08:30 tot 16:30 en op zaterdag dicht. Van 1 maart tot en met 31 oktober gelden op werkdagen 07:30 tot 17:30 en op zaterdag 08:00 tot 12:00. Van 24 december tot en met 1 januari is het bedrijf 9 dagen dicht. Naam, adres, telefoon en uren zijn verzonnen.
+
+Voorbeeld: het winterrooster loopt eerst van 1 november tot en met 23 december en daarna van 2 januari tot en met 28 februari. Elk winterdeel heeft 2 regels, voor werkdagen en voor zaterdag. Samen met 2 regels voor het hoogseizoen en 1 blok voor de kerstsluiting kom je op 7 blokken. Voor elk winterdeel staan dezelfde tijden in de code. Alleen de datums verschillen.
 
 ```json
 {
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "Hoveniersbedrijf Jansen",
-  "description": "Tuinaanleg, tuinonderhoud, bestrating en snoeiwerk in de regio.",
-  "url": "https://www.voorbeeld-hovenier.nl/",
-  "telephone": "+31-6-00000000",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Voorbeeldstraat 1",
-    "postalCode": "1234 AB",
-    "addressLocality": "Voorbeeldstad",
-    "addressCountry": "NL"
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-      "opens": "07:30:00",
-      "closes": "18:00:00",
-      "validFrom": "2027-03-01",
-      "validThrough": "2027-10-31"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Saturday",
-      "opens": "08:00:00",
-      "closes": "12:00:00",
-      "validFrom": "2027-03-01",
-      "validThrough": "2027-10-31"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-      "opens": "08:30:00",
-      "closes": "16:30:00",
-      "validFrom": "2027-11-01",
-      "validThrough": "2028-02-29"
-    }
-  ]
+"@context":
+"https://schema.org",
+"@type":
+"HomeAndConstructionBusiness"
+,
+"name":
+"Hoveniersbedrijf De Linde",
+"telephone":
+"+31-33-0000000",
+"address": {
+"@type": "PostalAddress",
+"streetAddress":
+"Voorbeeldweg 1",
+"postalCode": "3800 AA",
+"addressLocality":
+"Amersfoort",
+"addressCountry": "NL"
+},
+"openingHoursSpecification"
+: [
+{
+"@type":
+"OpeningHoursSpecification",
+"dayOfWeek": [
+"Monday",
+"Tuesday",
+"Wednesday",
+"Thursday",
+"Friday"
+],
+"opens": "08:30",
+"closes": "16:30",
+"validFrom": "2026-11-01",
+"validThrough": "2026-12-23"
+},
+{
+"@type":
+"OpeningHoursSpecification",
+"dayOfWeek": "Saturday",
+"opens": "00:00",
+"closes": "00:00",
+"validFrom": "2026-11-01",
+"validThrough": "2026-12-23"
+},
+{
+"@type":
+"OpeningHoursSpecification",
+"opens": "00:00",
+"closes": "00:00",
+"validFrom": "2026-12-24",
+"validThrough": "2027-01-01"
+},
+{
+"@type":
+"OpeningHoursSpecification",
+"dayOfWeek": [
+"Monday",
+"Tuesday",
+"Wednesday",
+"Thursday",
+"Friday"
+],
+"opens": "08:30",
+"closes": "16:30",
+"validFrom": "2027-01-02",
+"validThrough": "2027-02-28"
+},
+{
+"@type":
+"OpeningHoursSpecification",
+"dayOfWeek": "Saturday",
+"opens": "00:00",
+"closes": "00:00",
+"validFrom": "2027-01-02",
+"validThrough": "2027-02-28"
+},
+{
+"@type":
+"OpeningHoursSpecification",
+"dayOfWeek": [
+"Monday",
+"Tuesday",
+"Wednesday",
+"Thursday",
+"Friday"
+],
+"opens": "07:30",
+"closes": "17:30",
+"validFrom": "2027-03-01",
+"validThrough": "2027-10-31"
+},
+{
+"@type":
+"OpeningHoursSpecification",
+"dayOfWeek": "Saturday",
+"opens": "08:00",
+"closes": "12:00",
+"validFrom": "2027-03-01",
+"validThrough": "2027-10-31"
+}
+]
 }
 ```
 
-Alles in dit voorbeeld is verzonnen: naam, adres, nummer en tijden. Vervang ze door je eigen gegevens. Een paar dingen om op te letten:
+### Dagen dicht en de kerstsluiting
 
-- **Datums schrijf je als jaar-maand-dag.** Tijden als uren, minuten en seconden.
-- **Een dag die niet in de lijst staat, ben je dicht.** Schema.org gaat ervan uit dat je open bent als er een openingstijd staat, en anders niet. Zondag staat er hier dus niet in.
-- **Een seizoensblok loopt af.** Na de laatste datum gelden die uren niet meer. Zet in je agenda een moment om de datums voor het volgende jaar bij te werken, anders staat je markup na een tijd leeg.
-- **Uitzonderingen gaan apart.** Voor feestdagen of een week bouwvak heeft schema.org `specialOpeningHoursSpecification`, dat de gewone uren voor een korte periode overschrijft.
+Een dag dicht schrijf je volgens Google met `opens` en `closes` allebei op 00:00. Voor een sluiting over een datumbereik kun je het blok zonder `dayOfWeek` invullen. De combinatie van 00:00 tot 23:59 betekent dat je de hele dag open bent.
 
-Laat dezelfde seizoensuren ook zichtbaar op je contactpagina staan. Bijvoorbeeld als klein tabelletje "voorjaar en zomer" en "herfst en winter". Dan klopt de code met de pagina, en je klant ziet meteen wanneer hij je kan bereiken.
+Voorbeeld: op zaterdag 19 december geldt het eerste winterdeel en staat er 00:00 bij openen én sluiten. Op zaterdag 26 december geldt het blok voor de kerstsluiting. Op zaterdag 2 januari staat de gewone wintersluiting weer in het rooster. Zo kun je met drie zaterdagen nagaan of je de juiste datumgrenzen hebt gezet.
 
-## Waar de markup op je site hoort
+### 5 regels voor datums en tijden
 
-Je bedrijfsgegevens horen thuis op een vaste plek: je homepage of je contactpagina, waar naam, adres en openingstijden ook voor bezoekers staan. Zet het niet op elke pagina met andere gegevens, en zeker niet op je blogartikelen. Die krijgen op de meeste moderne sites al een eigen, automatisch gegenereerd artikelschema.
+1. Schrijf datums in de volgorde jaar, maand, dag. Gebruik bijvoorbeeld `2027-03-01`.
+2. Schrijf tijden in 24 uursnotatie. Gebruik bijvoorbeeld 17:30 voor half zes.
+3. Laat periodes aansluiten. In het voorbeeld volgt 24 december direct op de laatste dag van het eerste winterdeel.
+4. Controleer bij het overnemen van de planning de laatste dag van februari. Voorbeeld: als je winterperiode in februari 2028 eindigt en je hoogseizoen op 1 maart start, neem dan ook 29 februari op in je winterrooster.
+5. Gebruik Engelse dagnamen zoals `Monday` en `Saturday`. Controleer de lijst met werkdagen naast de afzonderlijke zaterdagregel.
 
-Werk je met een website op een bouwplatform, kijk dan eerst of dat platform al een lokaal-bedrijfsschema maakt. Soms staat er al iets, met verouderde tijden of zonder seizoensblokken. Twee blokken met verschillende tijden helpen niemand. Kies er één en houd die bij. Laat je site maken, vraag dan bij de oplevering expliciet naar de markup. Bij een [professionele website voor hoveniers](/gratis-website) hoort het gewoon bij de basis.
+## Waar de code op je site komt
 
-Werk je in meerdere plaatsen? Dan is het verleidelijk om per stadspagina een eigen adres in de markup te zetten. Doe dat alleen als je daar ook echt een vestiging hebt. Een werkgebied is iets anders dan een adres. Hoe je met plaatsnamen omgaat in de rest van je vindbaarheid, staat in het stuk over [lokale seo voor tuinklussen](/blog/lokale-seo-hovenier-tuinklussen).
+Kies met je webbouwer een vaste plek voor je bedrijfsgegevens, zoals de homepage of contactpagina. Vraag of je website al bedrijfsgegevens in code toevoegt. Als je een [professionele website voor hoveniers](/gratis-website) laat maken, bespreek dan wie het rooster invoert en wie de volgende seizoenswisseling bijwerkt.
 
-## Controleren of het klopt
+### Kijk welke invoer de code voedt
 
-Code die je niet test, werkt vaak niet. Gelukkig is controleren gratis en snel.
+Voorbeeld: de websitebouwer vindt 2 bedrijfsblokken. Het ene noemt 08:30 als openingstijd, het andere 07:30, en geen van beide heeft datums. Vraag welke invoer bij elk blok hoort en kies welke je voortaan beheert. Laat de webbouwer daarna controleren welke tijden de pagina werkelijk bevat. Gebruik de contactpagina om vast te stellen welke tekst een bezoeker bij elk seizoen ziet.
 
-1. **Rich Results Test van Google.** Plak de URL van je pagina of het codeblok erin. Google adviseert je markup hiermee te valideren en kritieke fouten te herstellen. Waarschuwingen over aanbevolen velden zijn optioneel, fouten niet.
-2. **Schema Markup Validator** (validator.schema.org). Die controleert of je de woordenlijst van schema.org goed gebruikt. Hier zie je direct als een type niet bestaat, zoals dat "LandscapingBusiness".
-3. **Search Console.** Na publicatie kun je in Search Console vragen om de pagina opnieuw te laten crawlen. In de rapporten zie je daarna of Google de markup oppikt en of er fouten zijn.
+### Meer plaatsen, één adres
 
-Doe de controle ook na elke wijziging aan je openingstijden. Een verkeerd geplaatste komma maakt het hele blok onleesbaar.
+Voorbeeld: je onderhoudt tuinen in 6 plaatsen vanuit 1 vestiging. Neem het vestigingsadres op in het bedrijfsblok en zet de 6 plaatsen in een leesbare beschrijving van je werkgebied op de pagina. Zo blijven de locatie van je bedrijf en de plaatsen waar je werkt herkenbaar voor wie de gegevens beheert.
 
-## Een vast moment per seizoen
+Voorbeeld: je webbouwer voert voor maandag tot en met vrijdag 08:30 in, terwijl de contactpagina voor maandag 09:00 vermeldt. Een tweede regel voor maandag maakt het verschil zichtbaar zodra je het rooster per dag naast de code legt. Splits in zo'n geval maandag af in je invoer. Kijk daarna ook naar dinsdag, zodat je kunt zien of de overige 4 werkdagen hun gewone begintijd hebben gehouden.
 
-![Een vast moment per seizoen](/images/blog/schema-markup-hovenier-seizoensuren-2.jpg)
+## Controleren in 4 stappen
 
-Schema markup is geen klus van één keer, maar wel een kleine. Het werk zit vooral in de eerste keer: het juiste type, de juiste gegevens, de seizoensblokken. Daarna is het twee keer per jaar een kort klusje: datums vooruit zetten, tijden checken, testen.
+1. **Schema Markup Validator.** Plak de code of het paginaadres in de validator. Kijk welke bedrijfsgegevens de tool uitleest en vergelijk de blokken met je rooster.
+2. **Rich Results Test van Google.** Google adviseert je markup hiermee te testen. Herstel kritieke fouten en bekijk welke aanbevolen velden ontbreken.
+3. **Vergelijk je uren.** Leg de code, contactpagina en het Google Bedrijfsprofiel naast elkaar en loop de begindag en einddag van elke periode langs.
+4. **URL-inspectie in Search Console.** Inspecteer de gewijzigde pagina zodra die online staat. Google beschrijft URL-inspectie ook als manier om een nieuwe crawl aan te vragen.
 
-Een handige vuistregel: koppel het aan momenten die je toch al hebt. Als je in februari je voorjaarsplanning maakt, zet je ook de zomeruren in je markup en op je contactpagina. Als je in oktober je winterplanning opstelt, doe je hetzelfde voor de winteruren. En controleer meteen of je Google Bedrijfsprofiel dezelfde tijden toont.
+Voorbeeld: je sluit op 24 december, maar de contactpagina zegt dat je tot 24 december bereikbaar bent. Schrijf ‘laatste werkdag 23 december’ op de pagina en controleer of de sluiting in de code op 24 december begint. Daarmee kan een collega de overgang nakijken zonder zelf te hoeven invullen wat ‘tot’ betekent.
 
-Weet je niet of jouw site al schema markup heeft, of wat erin staat? Met de [gratis ai scan voor hoveniers](/gratis-scan) zie je wat zoekmachines nu over je bedrijf lezen en waar het eerste gat zit. Jij maakt tuinen mooi, je website vertelt eerlijk wanneer je bereikbaar bent.
+## Je jaarritme: 2 vaste momenten
+
+Koppel de controle aan je jaarplanning. Bewaar bij het rooster wie de contactpagina aanpast, wie de code bijwerkt en wie de definitieve uren nakijkt.
+
+- **Begin februari:** leg de startdatum van het hoogseizoen en de zaterdaguren vast.
+- **Begin oktober:** zet de winteruren en eventuele sluitingsdagen op papier.
+- **Na elke wijziging:** vergelijk de ingevoerde datums met het rooster en doorloop de 4 controles.
+
+Voorbeeld: je wilt het hoogseizoen met 2 weken verlengen. Verzet zowel de laatste dag van het hoogseizoen als de eerste dag van het winterrooster. Controleer daarna de eerste zaterdag die door de wijziging andere uren krijgt.
+
+Voorbeeld: een zomerrooster heeft 2 regels, één voor werkdagen en één voor zaterdag, en alleen de eerste regel is bij de jaarlijkse controle bijgewerkt. Bij de eerste zaterdag in maart zou het zaterdagblok dan nog de oude datums bevatten. Loop bij elk seizoen daarom beide regels langs. Houd het overzicht van werkdagen en zaterdagen naast elkaar zodat je per regel de geldigheidsdatums kunt afvinken.
+
+## Veelgestelde vragen
+
+### Kan ik hiermee mijn positie in Google sturen?
+
+Nee. Je kunt Google de bedrijfsuren doorgeven via openingHoursSpecification. Google belooft geen weergave van de uren van een afzonderlijke dienst of een hogere positie. Zet de snoeiuren daarom ook in de tekst op je site. Beoordeel je wijziging op de juistheid van die gegevens. Voor het bredere werk aan je zichtbaarheid is er de uitleg over [lokaal gevonden worden voor tuinklussen](/blog/lokale-seo-hovenier-tuinklussen).
+
+### Ik werk vanuit huis en toon mijn adres liever niet. Wat dan?
+
+Google noemt `address` als verplicht veld voor dit bedrijfsblok. Bespreek met je webbouwer wat je op je site wilt vermelden voordat je dat veld invult. Vul geen adres in van een plek waar je bedrijf geen vestiging heeft.
+
+### Moet ik elk jaar nieuwe code maken?
+
+Je kunt dezelfde opbouw gebruiken en de datums en tijden aanpassen. Voorbeeld: verschuift je kerstsluiting van 24 naar 23 december, pas dan ook de einddatum van het winterblok vóór de sluiting aan naar 22 december.
+
+### Kan mijn websitebouwer dit voor me doen?
+
+Geef je webbouwer de contactpagina en het rooster. Vraag bij de oplevering welk onderdeel van je website de code maakt en loop samen één gewone werkdag en één afwijkende dag na. Dan weet je waar je de volgende wijziging moet laten invoeren.
+
+## Aan de slag met je uren
+
+Pak je contactpagina en schrijf op wanneer je bereikbaar bent op werkdagen, op zaterdag en tijdens de eerstvolgende sluiting. Noteer bij een seizoensdienst ook wanneer je die aanneemt en op welke dagen je afspraken maakt. Markeer de begindatum en einddatum van elk rooster en geef dat overzicht aan degene die je code beheert. Begin de controle bij de eerste dag waarop je uren afwijken.
+
+Wil je je vindbaarheid breder bekijken? Vraag de [gratis ai scan voor hoveniers](/gratis-scan) aan.

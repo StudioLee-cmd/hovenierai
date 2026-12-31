@@ -7,6 +7,14 @@
     "summary": "first",
     "table": "wide"
   },
+  "schema-markup-hovenier-seizoensuren": {
+    "cover": "first",
+    "position": "left",
+    "quote": "wide",
+    "related": "after",
+    "summary": "first",
+    "table": "inline"
+  },
   "terugbelverzoeken-bewaken-hovenier": {
     "cover": "left",
     "position": "right",

@@ -61,7 +61,7 @@ const steps = [
   {
     number: "01",
     title: "Wij richten jouw telefonist in",
-    desc: `We configureren de AI met jouw bedrijfsnaam, diensten, openingstijden en begroeting. Jij keurt het af.`,
+    desc: `We configureren de AI met jouw bedrijfsnaam, diensten, openingstijden en begroeting. Jij keurt het goed.`,
   },
   {
     number: "02",
@@ -322,10 +322,7 @@ export default function VoiceAIContent() {
             <p>
               Bereikbaarheid is het verschil tussen een volle agenda en lege
               weken. In de {nicheSingular}sbranche bellen klanten het liefst direct
-              want ze willen nu een afspraak, niet morgen. Onderzoek laat zien
-              dat 80% van de bellers die op een voicemail uitkomen, niet
-              terugbellen. Ze bellen simpelweg het volgende bedrijf in de
-              Google-resultaten.
+              want ze willen nu een afspraak, niet morgen. De AI-telefonist neemt op in jouw bedrijfsnaam.
             </p>
             <p>
               Met een Voice AI telefonist ben je altijd bereikbaar, zonder
@@ -439,7 +436,7 @@ export default function VoiceAIContent() {
               transition={{ duration: 0.6 }}
             >
               <h2 className="text-2xl md:text-3xl font-bold mb-4">Spoedoproepen 24/7 opvangen, ook `'`s nachts</h2>
-              <p className="text-foreground-accent leading-relaxed">60% van hoveniers-oproepen komt buiten kantooruren binnen. Zonder Voice AI gaan die naar de concurrent. Met Voice AI plant de AI direct een afspraak, stuurt een WhatsApp-samenvatting en plant in jouw agenda, zonder dat jij iets hoeft te doen.</p>
+              <p className="text-foreground-accent leading-relaxed">Ook buiten kantooruren kunnen klanten bellen. Met Voice AI plant de AI direct een afspraak, stuurt een WhatsApp-samenvatting en plant in jouw agenda, zonder dat jij iets hoeft te doen.</p>
             </motion.div>
           </div>
           <h3 className="text-xl md:text-2xl font-bold text-center mb-6">Combineer met andere AI-tools</h3>

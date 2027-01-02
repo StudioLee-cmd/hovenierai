@@ -110,7 +110,7 @@ const faqs = [
   },
   {
     question: `Hoeveel reviews kan ik verwachten per maand?`,
-    answer: `Dit hangt af van het aantal klanten dat je bedient. Gemiddeld zien we dat 30-40% van de klanten die een review-verzoek ontvangen ook daadwerkelijk een review achterlaat. Bij 20 klanten per week kun je dus rekenen op 6-8 nieuwe reviews per week. Dat loopt snel op.`,
+    answer: `Dit hangt af van het aantal klanten dat je bedient. Elke klant die je uitnodigt, beslist zelf of die een beoordeling achterlaat.`,
   },
   {
     question: "Wat doe ik met een negatieve review?",
@@ -222,17 +222,13 @@ export default function ReviewsContent() {
             </h2>
             <div className="prose prose-lg dark:prose-invert max-w-none text-gray-700 dark:text-gray-300">
               <p>
-                93% van de consumenten leest online reviews voordat ze een {niche} kiezen. Google
+                Klanten kunnen online ervaringen van anderen lezen voordat ze kiezen. Google
                 Reviews zijn het digitale equivalent van mond-tot-mondreclame, en ze zijn
                 zichtbaar voor iedereen. Meer en betere reviews betekent niet alleen meer
                 vertrouwen, maar ook hogere rankings in Google Maps.
               </p>
               <p>
-                Voor {nichePlural} zijn reviews extra belangrijk. Klanten vertrouwen op de ervaringen
-                van anderen wanneer ze iemand in hun huis of bedrijf binnenlaten. Een {niche} met
-                4.8 sterren en 200+ reviews wint het altijd van een concurrent met 4.2 sterren
-                en 15 reviews. Het verschil? Een slim review-systeem dat automatisch om
-                beoordelingen vraagt op precies het juiste moment.
+                Voor {nichePlural} zijn reviews extra belangrijk. Beoordelingen helpen mensen een keuze te maken. Het reviewsysteem stuurt automatisch een uitnodiging om een beoordeling achter te laten.
               </p>
             </div>
           </motion.div>
@@ -391,9 +387,7 @@ export default function ReviewsContent() {
             <div className="prose prose-lg dark:prose-invert max-w-none text-gray-700 dark:text-gray-300">
               <p>
                 Als {niche} leef je van vertrouwen. Klanten laten iemand in hun huis of bedrijf
-                komen en willen zeker weten dat ze een goede keuze maken. Google Reviews zijn
-                daarbij de belangrijkste vertrouwensfactor: 88% van de consumenten vertrouwt
-                online reviews net zoveel als persoonlijke aanbevelingen.
+                komen en willen zeker weten dat ze een goede keuze maken. Google Reviews laten zien welke ervaringen eerdere klanten delen.
               </p>
               <p>
                 Maar reviews vragen kost tijd en voelt ongemakkelijk. Met een automatisch systeem
@@ -517,7 +511,7 @@ export default function ReviewsContent() {
               transition={{ duration: 0.6 }}
             >
               <h2 className="text-2xl md:text-3xl font-bold mb-4">Lokaal worden gevonden = vooral reviews</h2>
-              <p className="text-foreground-accent leading-relaxed">Voor hoveniers zijn Google reviews de allerbelangrijkste ranking-factor in lokale search. Klanten kiezen in 87% van de gevallen voor het bedrijf met de meeste én hoogste sterren. Ons systeem stuurt automatisch een review-verzoek na elke klus, met directe link naar Google.</p>
+              <p className="text-foreground-accent leading-relaxed">In Google Maps kunnen klanten de beoordelingen van bedrijven vergelijken. Ons systeem stuurt automatisch een review-verzoek na elke klus, met directe link naar Google.</p>
             </motion.div>
           </div>
           <h3 className="text-xl md:text-2xl font-bold text-center mb-6">Combineer met andere AI-tools</h3>

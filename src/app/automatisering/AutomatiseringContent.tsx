@@ -69,7 +69,7 @@ const reminderExamples = [
 ];
 
 const integrations = [
-  { icon: BsWhatsapp, title: "WhatsApp Business", desc: "Het hoofdkanaal: 90% van hoveniers-klanten checkt WhatsApp sneller dan e-mail." },
+  { icon: BsWhatsapp, title: "WhatsApp Business", desc: "Stuur bevestigingen en herinneringen via WhatsApp." },
   { icon: BsTelephone, title: "SMS / Telefoon", desc: "Voor klanten die geen WhatsApp gebruiken: gewoon een SMS. Werkt op elke telefoon." },
   { icon: BsCalendar3, title: "Google Calendar + Outlook", desc: "Afspraken sync je agenda automatisch. Geen dubbel-boekingen tussen jou en je collega's." },
   { icon: BsBoxSeam, title: "Boekingssystemen", desc: "Custom boekingsformulier, online afsprakenboeker en Voice AI vullen dezelfde agenda." },
@@ -383,7 +383,7 @@ export default function AutomatiseringContent() {
         <div className="max-w-5xl mx-auto">
           <h2 className="text-2xl md:text-3xl font-bold text-center mb-3">WhatsApp-eerst, niet email-eerst</h2>
           <p className="text-foreground-accent text-center mb-10 max-w-2xl mx-auto">
-            Klanten van {niche} checken WhatsApp 4x sneller dan email. We bouwen alle flows daarom WhatsApp-first, met SMS/e-mail als backup.
+            Klanten krijgen je bericht op WhatsApp. We bouwen alle flows daarom WhatsApp-first, met SMS/e-mail als backup.
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {integrations.map((i, idx) => (

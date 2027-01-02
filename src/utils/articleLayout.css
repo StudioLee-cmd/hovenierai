@@ -20,6 +20,25 @@
     background-position: center;
 }
 [data-cover] [data-plate] img { object-fit: contain; }
+/* Older posts have no layout choice. Next omits data-cover on their parent. */
+:not([data-cover]) > [data-plate]:has(> img.object-cover),
+.h-\[200px\].md\:h-\[400px\]:has(> img.object-cover[src*="/images/blog/"]):not([data-plate]) {
+    height: auto;
+    aspect-ratio: 16 / 9;
+    max-width: 48rem;
+    margin-inline: auto;
+}
+.group > a.h-48:has(> img.object-cover[src*="/images/blog/"]) {
+    height: auto;
+    aspect-ratio: 16 / 9;
+    flex-shrink: 0;
+}
+[data-plate] > img.object-cover,
+.h-\[200px\].md\:h-\[400px\] > img.object-cover[src*="/images/blog/"],
+.group > a.h-48 > img.object-cover[src*="/images/blog/"] {
+    object-fit: contain;
+    transform: none !important;
+}
 .blog-card-img { aspect-ratio: 16 / 9; flex-shrink: 0; }
 .blog-card-img img { object-fit: contain; transform: none !important; }
 [data-cover="last"] [data-plate], [data-cover="right"] [data-plate] { order: 1; }

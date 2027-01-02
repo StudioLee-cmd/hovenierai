@@ -164,7 +164,7 @@ export default function ChatbotContent() {
           <div className="relative w-full aspect-[16/9] rounded-2xl overflow-hidden border border-[var(--card-border)] shadow-2xl">
             <Image
               src="/images/services/chatbot-hero.jpg" aria-describedby="ai-beeld-chatbot-hero"
-              alt="AI chatbot voor hoveniers: homeowner stelt vraag via chat"
+              alt="AI chatbot voor hoveniers: een vraag via de chat"
               fill
               priority
               className="object-cover"
@@ -279,7 +279,7 @@ export default function ChatbotContent() {
               <AiLabel id="ai-beeld-chatbot-workflow" />
             </div>
             <p className="text-center text-sm text-foreground-accent mt-3 max-w-2xl mx-auto">
-              Een homeowner stelt `'`s avonds een vraag: chatbot vangt op, jij krijgt direct notificatie.
+              Een klant stelt &apos;s avonds een vraag. De chatbot vangt de vraag op en stuurt jou een melding.
             </p>
           </motion.div>
 
@@ -323,9 +323,7 @@ export default function ChatbotContent() {
             <p>
               In de {nicheSingular}sbranche draait alles om snelheid en vertrouwen. Een
               klant die via Google op jouw website landt, verwacht direct
-              antwoord. Niet morgen, niet over een uur, maar nu. Uit onderzoek
-              blijkt dat 78% van de leads kiest voor het bedrijf dat als
-              eerste reageert. Met een AI chatbot ben jij dat bedrijf, altijd.
+              antwoord. Niet morgen, niet over een uur, maar nu. De chatbot beantwoordt vragen over je bedrijf, ook buiten openingstijden.
             </p>
             <p>
               Daarnaast bespaar je als ondernemer enorm veel tijd. Geen
